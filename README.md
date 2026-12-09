@@ -7,7 +7,7 @@ $ whoami
 Guilherme // Lyst
 ```
 
-IT student transitioning into **Cybersecurity**. Coding in **Python** since 2020 (with a small background in Machine Learning), currently focused on networking fundamentals, Linux internals, and security automation.
+IT student transitioning into **Cybersecurity**. Coding in **Python** since 2020 (with a little background in Machine Learning), currently focused on networking fundamentals, Linux internals, and security automation.
 
 ```yaml
 focus:

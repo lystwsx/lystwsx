@@ -26,13 +26,6 @@ Estudante de TI construindo uma base técnica sólida para ingressar na área de
 
 ---
 
-### 📂 Repositórios de Estudo
-
-* **[`study-notes`](https://github.com/[seu-usuario]/study-notes)** — Resumos e anotações organizadas dos meus estudos de TI, redes e introdução à cibersegurança.
-* **[`python-practice`](https://github.com/[seu-usuario]/python-practice)** — Exercícios e pequenos scripts desenvolvidos enquanto pratico lógica de programação e automação básica com Python.
-
----
-
 ### 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[seu-linkedin]/)

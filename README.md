@@ -1,4 +1,4 @@
-# Hi there, I'm Guilherme aka Lyst 👋
+# Hi there, I'm Guilherme but you can call me Lyst 👋
 ### Machine Learning & Deep Learning Engineer
 
 I build data-driven solutions and intelligent systems, focusing on designing, training, and deploying predictive models and Deep Learning architectures.

@@ -4,7 +4,7 @@
   </a>
 </div>
 
-# Olá, eu sou o [Seu Nome] 👋
+# Olá, eu me chamo Guilherme mas você também pode me chamar de Lyst 👋
 
 Estudante de TI construindo uma base técnica sólida para ingressar na área de **Cibersegurança**. Atualmente focado em entender como redes, sistemas operacionais e código funcionam na prática.
 

@@ -1,31 +1,28 @@
 <div align="right">
-  <a href="README.md">
-    <img src="https://img.shields.io/badge/Trocar idioma para-English-blue?style=for-the-badge" alt="Read in English"/>
-  </a>
+  <a href="README.md">[ EN-US ]</a>
 </div>
 
-# Olá, eu me chamo Guilherme mas você também pode me chamar de Lyst 👋
+```bash
+$ whoami
+Guilherme // Lyst
+```
 
-Estudante de TI construindo uma base técnica sólida para ingressar na área de **Cibersegurança**. Atualmente focado em entender como redes, sistemas operacionais e código funcionam na prática.
+Estudante de TI direcionando foco para **Cibersegurança**. Programo em **Python** desde 2020 (com bagagem em Machine Learning) e atualmente estudo fundamentos de redes, Linux e automação voltada à segurança.
+
+```yaml
+foco:
+  - Redes (TCP/IP, DNS, HTTP/S, Análise de Pacotes)
+  - Linux & Administração via Terminal
+  - Automação & Ferramentas CLI em Python
+  - Fundamentos de Segurança Ofensiva e Defensiva
+
+stack: [Python, Linux, Bash, Git, Machine Learning]
+```
+
+### Projetos & Anotações
+* [`cybersec-notes`](https://github.com/[seu-usuario]/cybersec-notes) — Anotações sobre redes, Linux e fundamentos de segurança.
+* [`python-sec-tools`](https://github.com/[seu-usuario]/python-sec-tools) — Scripts CLI para varredura de rede e análise de logs.
+* [`ml-projects`](https://github.com/[seu-usuario]/ml-projects) — Projetos anteriores em Python e Machine Learning.
 
 ---
-
-### 🎯 Roteiro Atual de Estudos
-* **Fundamentos de Redes:** Entendendo como os dados trafegam (endereçamento IP, sub-redes, DNS, HTTP/HTTPS e portas).
-* **Sistemas Operacionais & Linux:** Familiarização com o ambiente Linux, comandos de terminal e administração básica de sistemas.
-* **Lógica de Programação com Python:** Praticando os fundamentos de Python e criando pequenos scripts para automatizar tarefas simples.
-* **Conceitos de Segurança:** Estudando princípios introdutórios de segurança através de cursos da Cisco Networking Academy e documentações técnicas.
-
----
-
-### 🛠️ Tecnologias & Ferramentas em Aprendizado
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[seu-linkedin]/)
+[LinkedIn](https://www.linkedin.com/in/[seu-linkedin]/) 

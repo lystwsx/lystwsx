@@ -20,9 +20,9 @@ stack: [Python, Linux, Bash, Git, Machine Learning]
 ```
 
 ### Projetos & Anotações
-* [`cybersec-notes`](https://github.com/[seu-usuario]/cybersec-notes) — Anotações sobre redes, Linux e fundamentos de segurança.
-* [`python-sec-tools`](https://github.com/[seu-usuario]/python-sec-tools) — Scripts CLI para varredura de rede e análise de logs.
-* [`ml-projects`](https://github.com/[seu-usuario]/ml-projects) — Projetos anteriores em Python e Machine Learning.
+* [`cybersec-notes`](https://github.com/lystwsx/cybersec-notes) — Anotações sobre redes, Linux e fundamentos de segurança.
+* [`python-sec-tools`](https://github.com/lystwsx/python-sec-tools) — Scripts CLI para varredura de rede e análise de logs.
+<!-- * [`ml-projects`](https://github.com/[seu-usuario]/ml-projects) — Projetos anteriores em Python e Machine Learning.-->
 
 ---
 [LinkedIn](https://www.linkedin.com/in/[seu-linkedin]/) 

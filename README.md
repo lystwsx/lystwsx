@@ -1,39 +1,31 @@
-# Hi there, I'm Guilherme but you can call me Lyst 👋
-### Machine Learning & Deep Learning Engineer
+<div align="right">
+  <a href="README.pt-br.md">
+    <img src="https://img.shields.io/badge/Idioma-Português-green?style=for-the-badge" alt="Ler em Português"/>
+  </a>
+</div>
 
-I build data-driven solutions and intelligent systems, focusing on designing, training, and deploying predictive models and Deep Learning architectures.
+# Hi there, I'm Guilherme, but you can call me Lyst too 👋
 
----
-
-### 🔭 Current Focus & Interests
-- 🧠 Deep Learning modeling using **PyTorch** and **TensorFlow / Keras** for Computer Vision, NLP, or Tabular data.
-- ⚙️ Optimizing data pipelines, feature engineering, and evaluating model performance.
-- 🚀 MLOps practices: experiment tracking, model versioning, and deploying REST APIs.
+IT student building a solid technical foundation to enter the **Cybersecurity** field. Currently focused on understanding how networks, operating systems, and code work from the ground up.
 
 ---
 
-### 🛠️ Tech Stack
+### 🎯 Current Study Roadmap
+* **Networking Fundamentals:** Learning how data travels across networks (IP addressing, subnets, DNS, HTTP/HTTPS, and ports).
+* **Operating Systems & Linux:** Getting familiar with the Linux environment, terminal commands, and system administration basics.
+* **Programming Logic with Python:** Practicing Python fundamentals and writing small scripts to automate simple tasks.
+* **Security Concepts:** Studying introductory security principles through Cisco Networking Academy courses and technical documentation.
 
-**Machine Learning & Deep Learning**  
+---
+
+### 🛠️ Tools & Technologies I'm Learning
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-**Deployment & Infrastructure**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### 📌 Featured Projects
+### 📫 Connect with me
 
-Currently private
----
-
-### 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-de-castro-a67a76247?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[your-linkedin]/)

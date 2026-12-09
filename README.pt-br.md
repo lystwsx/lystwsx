@@ -7,7 +7,7 @@ $ whoami
 Guilherme // Lyst
 ```
 
-Estudante de TI direcionando foco para **Cibersegurança**. Programo em **Python** desde 2020 (com bagagem em Machine Learning) e atualmente estudo fundamentos de redes, Linux e automação voltada à segurança.
+Estudante de TI direcionando foco para **Cibersegurança**. Programo em **Python** desde 2020 (com uma pequena bagagem em Machine Learning) e atualmente estudo fundamentos de redes, Linux e automação voltada à segurança.
 
 ```yaml
 foco:
